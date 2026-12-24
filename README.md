@@ -1,3 +1,19 @@
+# Java-Videogame-Versioning
+A lightweight, custom Java launcher built to handle automatic update checks and version management for *Bob the Necromancer* without relying on heavy third-party storefronts or launcher bloat.
+
+## Why I Built It
+I needed a simple, self-contained way to push prototype builds to players and keep their local files up to date without bundling a massive runtime or forcing everyone through a third-party client.
+
+## How It Works
+- Checks a remote version manifest against the local build version.
+- Downloads and swaps in updated game files only when a new build is detected.
+- Launches the game directly once everything matches.
+
+## About the game below and how to run it below:
+
+
+
+
 # 🧟 Bob the Necromancer
 
 > *"How did he die?"*
