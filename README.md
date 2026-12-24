@@ -37,7 +37,7 @@ Bob wakes up with no memories. Only his name. A mysterious voice calling itself 
 
 ## 🛠️ Built With
 
-* **Java**
+* **Java Swing**
 
 ---
 
