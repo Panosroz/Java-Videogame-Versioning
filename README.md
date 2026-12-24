@@ -9,7 +9,7 @@ I needed a simple, self-contained way to push prototype builds to players and ke
 - Downloads and swaps in updated game files only when a new build is detected.
 - Launches the game directly once everything matches.
 
-## About the game below and how to run it below:
+## About the game below and how to run it:
 
 
 
